@@ -260,8 +260,10 @@ function drawBellAndMirror(c, s, t) {
   c.beginPath(); c.arc(m.x + m.w / 2, m.y + 74, 26, 0, 7); c.fill();
   poly(c, [[m.x + 22, m.y + m.h], [m.x + 34, m.y + 118], [m.x + m.w - 34, m.y + 118], [m.x + m.w - 22, m.y + m.h]],
     "rgba(20,16,12,0.55)");
+  // scratched route, high contrast so the clue reads in a thumbnail
+  c.fillStyle = "rgba(24,18,12,0.55)"; rr(c, m.x + 14, m.y + 12, m.w - 28, 34, 8); c.fill();
   c.save(); c.translate(m.x + m.w / 2, m.y + 30); c.scale(-1, 1);
-  text(c, "4·2·6·1", 0, 0, 17, "rgba(243,231,205,0.75)", "center", "700", "Arial");
+  text(c, "4·2·6·1", 0, 0, 21, "#ffe9b0", "center", "700", "Arial");
   c.restore();
 }
 
