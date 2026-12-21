@@ -1,8 +1,8 @@
 # Between Floors — an elevator escape room
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-best--escape--room--game-c9973f)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
-[![license MIT](https://img.shields.io/badge/license-MIT-blue)](./LICENSE)
-[![plays offline](https://img.shields.io/badge/plays-offline%20in%20Chrome-green)](./game/index.html)
+[![make.fun · best-escape-room-game-20261221-1600](https://make.fun/badge/best-escape-room-game-20261221-1600.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![rank](https://make.fun/badge/best-escape-room-game-20261221-1600/kiko719/between-floors-kiko-20261221/rank.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/kiko719/between-floors-kiko-20261221/reward.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
 
 The lift stopped between floors, and the doors only open onto brick.
 One brass-and-walnut cabin in a single frame, three chained locks:
